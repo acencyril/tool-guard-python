@@ -24,8 +24,10 @@ No dependency. Python 3.10+. Works with the OpenAI Agents SDK, LangChain, MCP se
 ## Install
 
 ```bash
-pip install tool-guard
+pip install tool-guard-ai
 ```
+
+The package is `tool-guard-ai` on PyPI; the module is `tool_guard` and the command `tool-guard`.
 
 ## In five lines
 
